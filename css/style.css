@@ -75,7 +75,6 @@ body {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 18px;
     color: #b8b5c8;
-
     margin-bottom: 20px;
 }
 
@@ -181,7 +180,7 @@ body {
 
  .faixa-transicao {
     background-image: linear-gradient(to bottom, #0e0000 2%, rgba(14, 0, 0, 0.46) 50%, #0e0000 100%),
-        url(../img/corredoriluminado.png);
+    url(../img/corredoriluminado.png);
     background-size: cover; 
     background-position: center;
     padding: 110px 0; /*segundo valor e o espaço nas lateral*/
